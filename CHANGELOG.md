@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/wyattjoh/pi-claude-bridge/compare/v0.1.1...v0.1.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* queue peer messages while a pi run is starting ([d87aed3](https://github.com/wyattjoh/pi-claude-bridge/commit/d87aed3e1bc9a845331cf313736ca546e0cc13ed))
+
 ## 0.1.1 (2026-08-10)
 
 
